@@ -11,7 +11,7 @@ LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda
 # code (CMake project + protos + tests) lives on the `develop` branch, so we
 # must build from `develop`.
 SRC_URI = " \
-    git://github.com/soccentric-vela/Vela-HAL.git;protocol=https;branch=develop \
+    git://github.com/soccentric-vela/Vela-HAL.git;protocol=https;branch=master \
     file://0001-protos-fallback-grpc_cpp_plugin-for-cross.patch \
     file://security.md \
 "
