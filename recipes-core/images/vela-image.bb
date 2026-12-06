@@ -47,7 +47,9 @@ IMAGE_INSTALL:append = " \
 "
 
 # Vela stack
-IMAGE_INSTALL:append = " vela-hal vela-services"
+# Validation-only software; vela-image-production sets this empty.
+VELA_VALIDATION_PACKAGES ?= "vela-client"
+IMAGE_INSTALL:append = " vela-hal ${VELA_VALIDATION_PACKAGES} vela-services"
 
 # Target debugging and profiling
 IMAGE_FEATURES += "tools-debug"
