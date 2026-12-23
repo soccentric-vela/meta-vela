@@ -2,7 +2,7 @@ SUMMARY = "Vela OS — production image for Qualcomm Snapdragon QCS6490"
 DESCRIPTION = "Full image with A/B OTA, gRPC/Protobuf, Vela-HAL, hardware \
 interface tooling, and connectivity."
 HOMEPAGE = "https://github.com/soccentric-vela/Vela-OS"
-LICENSE = "MIT"
+LICENSE = "AGPL-3.0-only"
 
 require recipes-extended/images/core-image-full-cmdline.bb
 IMAGE_FEATURES += "ssh-server-openssh"

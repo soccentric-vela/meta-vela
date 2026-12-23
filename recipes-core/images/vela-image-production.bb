@@ -1,6 +1,6 @@
 SUMMARY = "Vela OS production image"
 DESCRIPTION = "Vela platform base with HAL, WebConfig and Instrumentation (where the board supports it). No validation client."
-LICENSE = "MIT"
+LICENSE = "AGPL-3.0-only"
 
 VELA_VALIDATION_PACKAGES = ""
 

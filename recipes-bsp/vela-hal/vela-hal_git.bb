@@ -2,10 +2,10 @@ SUMMARY = "Vela Hardware Abstraction Layer"
 DESCRIPTION = "HAL library for the Vela platform (Qualcomm QCS6490), \
 providing hardware abstraction interfaces."
 HOMEPAGE = "https://github.com/soccentric-vela/Vela-HAL"
-LICENSE = "MIT"
-# Upstream is MIT-licensed; BitBake uses the common MIT license text. BitBake requires
+LICENSE = "AGPL-3.0-only"
+# Upstream is AGPL-3.0-only; BitBake uses the common AGPL license text. BitBake requires
 # a LIC_FILES_CHKSUM entry. We point at a stable local file.
-LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda2f7b4f302"
+LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/AGPL-3.0-only;md5=73f1eb20517c55bf9493b7dd6e480788"
 
 # NB: the Vela-HAL *main* branch is only a README stub.  The real product
 # code (CMake project + protos + tests) lives on the `develop` branch, so we
