@@ -1,18 +1,20 @@
 # meta-vela
 
-Yocto layer for **Vela** (Qualcomm Snapdragon), part of the open-source Vela platform from [SOCCENTRIC](https://soccentric.com).
+## Overview
 
-It is used by [Vela-OS](https://github.com/soccentric-vela/Vela-OS), which holds the kas configuration that builds a full image.
+meta-vela is the Yocto layer for Vela on Qualcomm Snapdragon (Scarthgap). It holds the image recipes, package groups, board support and SWUpdate configuration.
 
-## Contributing
+## How it fits
 
-Open pull requests against `develop`. See the [contributing guide](https://github.com/soccentric-vela/.github/blob/main/CONTRIBUTING.md).
+![How meta-vela fits in](docs/diagrams/system.drawio.svg)
+
+Its recipes build Vela-HAL, Vela-Client and Vela-Configuration from source. Vela-OS includes this layer through its kas configuration to build the images.
+
+## Getting started
+
+See [Getting started](docs/getting-started.md).
+The earlier README is kept in [docs/overview.md](docs/overview.md).
 
 ## License
 
-Dual licensed.
-
-- **AGPL-3.0-only:** free for personal use, education, research and prototyping. You can also ship it if you publish your source as the [AGPL](LICENSE) requires.
-- **Production license:** for products that keep their source closed, contact info@soccentric.com.
-
-Third-party code in this repository keeps its own license.
+Dual licensed: AGPL-3.0-only (see [LICENSE](LICENSE)), or a production license for closed-source products (contact info@soccentric.com). Third-party code keeps its own license.
